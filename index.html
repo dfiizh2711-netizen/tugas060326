@@ -11,7 +11,102 @@
 </head>
 <body>
 
-  <!-- SVG Clip Path Definition for Card 2 Mask -->
+  <!-- SVG Cl<!--
+  ============================================================
+  HEADER FIX — Ganti bagian <header> di index.html DAN contact.html
+  dengan kode di bawah ini.
+  
+  Perubahan utama:
+  1. Hapus style="background-color:..." inline di #header-contact-btn
+  2. Tambah class "header-contact-btn-desktop" untuk kontrol via CSS
+  ============================================================
+-->
+
+<!-- Header Section (VERSI FIXED) -->
+<header id="main-header">
+  <div class="container nav-container">
+    <a href="index.html" class="logo" id="logo-link">
+      <div class="logo-icon">*</div>
+      <span>Finovate</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main Navigation">
+      <div class="nav-item-dropdown">
+        <a href="index.html" class="nav-item active" id="nav-home">
+          Home
+          <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#hero" class="dropdown-link">Beranda Utama</a>
+          <a href="#features" class="dropdown-link">Tentang Kami</a>
+          <a href="#services" class="dropdown-link">Layanan</a>
+        </div>
+      </div>
+
+      <div class="nav-item-dropdown">
+        <a href="#services" class="nav-item" id="nav-services">
+          Services
+          <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#services" class="dropdown-link">Strategi Korporat</a>
+          <a href="#services" class="dropdown-link">Penasihat Keuangan</a>
+          <a href="#services" class="dropdown-link">Perencanaan Investasi</a>
+        </div>
+      </div>
+
+      <div class="nav-item-dropdown">
+        <a href="#" class="nav-item" id="nav-industries">
+          Industries
+          <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#" class="dropdown-link">Perbankan &amp; FinTech</a>
+          <a href="#" class="dropdown-link">Real Estate</a>
+          <a href="#" class="dropdown-link">Pasar Global</a>
+        </div>
+      </div>
+
+      <div class="nav-item-dropdown">
+        <a href="#" class="nav-item" id="nav-about">
+          About
+          <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </a>
+        <div class="dropdown-menu">
+          <a href="#" class="dropdown-link">Tim Kami</a>
+          <a href="#" class="dropdown-link">Karir</a>
+          <a href="#" class="dropdown-link">Penghargaan</a>
+        </div>
+      </div>
+
+      <a href="#" class="nav-item nav-item-outline" id="nav-insight">Insight</a>
+    </nav>
+
+    <div class="nav-right">
+      <!-- Search button: HAPUS inline style, biarkan CSS yang kontrol -->
+      <button class="search-btn" id="search-toggle" aria-label="Search">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="8" cy="8" r="6"/>
+          <line x1="18" y1="18" x2="12" y2="12"/>
+        </svg>
+      </button>
+
+      <!-- Contact Us: HAPUS style="background-color:..." inline -->
+      <a href="contact.html" class="btn btn-primary" id="header-contact-btn">
+        Contact Us
+      </a>
+
+      <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="6" x2="20" y2="6"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="18" x2="20" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+ip Path Definition for Card 2 Mask -->
   <svg width="0" height="0" style="position: absolute;">
     <defs>
       <clipPath id="puzzle-clip" clipPathUnits="objectBoundingBox">
